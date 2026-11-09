@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:kultor/app/router/app_router.dart';
 import 'package:kultor/app/theme/app_theme.dart';
 
 class MyApp extends StatelessWidget {
@@ -6,11 +7,11 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return MaterialApp.router(
       title: 'Kultor',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.theme,
-      home: const HomePage(),
+      routerConfig: appRouter,
     );
   }
 }

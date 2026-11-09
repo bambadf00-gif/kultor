@@ -21,8 +21,9 @@ abstract final class AppTheme {
     ),
 
     appBarTheme: const AppBarTheme(
-      backgroundColor: AppColors.pureBlack,
+      backgroundColor: AppColors.background,
       foregroundColor: AppColors.primaryText,
+      scrolledUnderElevation: 0, 
       elevation: 0,
       centerTitle: false,
     ),
